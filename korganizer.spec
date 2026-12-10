@@ -5,7 +5,7 @@
 
 Summary:	KDE calendar and scheduling component
 Name:		korganizer
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 # cmake configs still contain a dead KPim6Mime fallback
 %global __requires_exclude cmake\\(KPim6Mime\\)|cmake\\(kpim6mime\\)
@@ -53,11 +53,9 @@ BuildRequires:	cmake(KF6CalendarCore)
 BuildRequires:	cmake(KPim6IdentityManagementCore)
 BuildRequires:	cmake(KPim6MailTransport)
 BuildRequires:	cmake(KPim6AkonadiMime)
-BuildRequires:	cmake(KPim6CalendarUtils)
 BuildRequires:	cmake(KF6Notifications)
 BuildRequires:	cmake(KF6Holidays)
 BuildRequires:	cmake(KPim6LdapCore)
-BuildRequires:	cmake(KPim6LdapWidgets)
 BuildRequires:	cmake(KPim6AkonadiCalendar)
 BuildRequires:	cmake(Phonon4Qt6)
 BuildRequires:	cmake(KPim6KontactInterface)
