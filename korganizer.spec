@@ -131,4 +131,6 @@ Citadel or OpenGroupware.org.
 %{_qtdir}/plugins/pim6/korganizer/lunarphases.so
 %{_qtdir}/plugins/pim6/korganizer/picoftheday.so
 %{_qtdir}/plugins/pim6/korganizer/thisdayinhistory.so
-%{_iconsdir}/hicolor/*/apps/realmoon-*.png
+%{_qtdir}/plugins/pim6/korganizer/hebrew.so
+%{_iconsdir}/hicolor/*/apps/moon-*.png
+%{_iconsdir}/hicolor/*/apps/goldmoon-*.png
